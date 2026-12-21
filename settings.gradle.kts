@@ -22,6 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "webcam"
+rootProject.name = "Webcam"
 include(":app")
- 
